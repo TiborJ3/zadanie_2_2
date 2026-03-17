@@ -13,27 +13,60 @@
     background-blend-mode: lighten;
   }
   #portfolio-1{
-    background-image: url('../img/portfolio1.jpg');
+    background-image: url('../img/portfolio/portfolio1.jpg');
   }
   #portfolio-2{
-    background-image: url('../img/portfolio2.jpg');
+    background-image: url('../img/portfolio/portfolio2.jpg');
   }
   #portfolio-3{
-    background-image: url('../img/portfolio3.jpg');
+    background-image: url('../img/portfolio/portfolio3.jpg');
   }
   #portfolio-4{
-    background-image: url('../img/portfolio4.jpg');
+    background-image: url('../img/portfolio/portfolio4.jpg');
   }
   #portfolio-5{
-    background-image: url('../img/portfolio5.jpg');
+    background-image: url('../img/portfolio/portfolio5.jpg');
   }
   #portfolio-6{
-    background-image: url('../img/portfolio6.jpg');
+    background-image: url('../img/portfolio/portfolio6.jpg');
   }
   #portfolio-7{
-    background-image: url('../img/portfolio7.jpg');
+    background-image: url('../img/portfolio/portfolio7.jpg');
   }
   #portfolio-8{
-    background-image: url('../img/portfolio8.jpg');
+    background-image: url('../img/portfolio/portfolio8.jpg');
   }
-  
+.slider {
+    position: relative;
+    max-width: 700px;
+    margin: 50px auto;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }

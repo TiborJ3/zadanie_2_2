@@ -13,29 +13,11 @@
     
     <main>
       <section class="slides-container">
-        <div class="slide fade">
-          <img src="img/banner1.jpg">
-          <div class="slide-text">
               <?php
-              include_once "parts/functions.php"
+              include_once "parts/functions.php";
+
+                generateSlides("img/banners");
               ?>
-              <?php pridajPozdrav()?>
-          </div>
-        </div>
-        
-        <div class="slide fade">
-          <img src="img/banner2.jpg">
-          <div class="slide-text">
-            Druhý nadpis
-          </div>
-        </div>
-        
-        <div class="slide fade">
-          <img src="img/banner3.jpg">
-          <div class="slide-text">
-            Tretí nadpis
-          </div>
-        </div>
         
         <a id="prev" class="prev">❮</a>
         <a id="next" class="next">❯</a>
@@ -44,6 +26,9 @@
       <section class="container">
         <div class="row">
           <div class="col-100 text-center">
+              <?php include_once "parts/functions.php";
+              pridajPozdrav();
+              ?>
               <p><strong><em>Elit culpa id mollit irure sit. Ex ut et ea esse culpa officia ea incididunt elit velit veniam qui. Mollit deserunt culpa incididunt laborum commodo in culpa.</em></strong></p>
           </div>
         </div>

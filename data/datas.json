@@ -1,0 +1,27 @@
+{
+  "text_banner": {
+    "banner1.jpg": "Prvý nadpis",
+    "banner2.jpg": "Druhý nadpis",
+    "banner3.jpg": "Tretí nadpis"
+  },
+  "otazky": [
+    "Ako sa mas?",
+    "Ake je dnes pocasie?",
+    "Aku mas oblubenu farbu"
+  ],
+  "odpovede": [
+    "Dobre",
+    "Slnecno",
+    "Modru"
+  ],
+  "portfolio": [
+    { "image": "portfolio1.jpg", "text": "Web stránka 1" },
+    { "image": "portfolio2.jpg", "text": "Web stránka 2" },
+    { "image": "portfolio3.jpg", "text": "Web stránka 3" },
+    { "image": "portfolio4.jpg", "text": "Web stránka 4" },
+    { "image": "portfolio5.jpg", "text": "Web stránka 5" },
+    { "image": "portfolio6.jpg", "text": "Web stránka 6" },
+    { "image": "portfolio7.jpg", "text": "Web stránka 7" },
+    { "image": "portfolio8.jpg", "text": "Web stránka 8" }
+  ]
+}
