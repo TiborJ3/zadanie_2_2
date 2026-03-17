@@ -33,7 +33,9 @@
         <div class="slide fade">
           <img src="img/banner1.jpg">
           <div class="slide-text">
-            Prvý nadpis
+              <?php
+              include_once "pridajPozdrav.php"
+              ?>
           </div>
         </div>
         
